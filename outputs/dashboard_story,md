@@ -1,0 +1,39 @@
+Task 9: Write Dashboard Story
+
+
+
+A )Executive summary :
+
+To monitor financial health, optimize operational efficiency, and identify high-value business opportunities
+
+B) What is performing well :
+
+Average sales remain average between 15 to 16 mn in last two years with profit margin of avg 8.5 mn across zone
+
+C) What is underperforming :
+
+Profit margin is not increasing in any customer segment.It remains same 
+
+D)What risks are visible :
+
+Delay in shipping .Appx 92% orders between 1-3 and 4-7 days.This delay is causing return or orders.
+
+E) What opportunities are visible :
+
+Across all segment return rate is high.
+
+F) Recommended business actions :
+
+To increase profit we must control delay in shipping to control return rate.
+
+G) Limitations of the dashboard :
+
+
+7) Suggested next analysis
+
+*) Segment ,category & subcategory discount vs shipping delay need deeper analysis
+*) Operational cost analysis on shipping delay and return rate 
+
+8) The story should connect charts together instead of describing each chart separately.
+
+Dashboard shows two year trend of sales with region wise, customer segment wise, category & sub category wise  profit, profit margin and return rate .It also show which customer segment has highest return rate.
